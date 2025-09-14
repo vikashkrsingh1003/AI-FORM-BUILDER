@@ -25,9 +25,7 @@ AI Form Builder is a powerful and user-friendly application that allows you to c
 ### Get Started
 1. **Clone the repository:**
 
-   ```bash
-   git clone https://github.com/-krishna-jha/AI-Resume-Builder.git
-   ```
+   
 
 2. **Install Dependencies:**
 
